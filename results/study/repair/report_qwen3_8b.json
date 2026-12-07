@@ -1,0 +1,389 @@
+{
+ "model": "qwen3_8b",
+ "bad_idx": [
+  881,
+  2291,
+  4664,
+  5291,
+  11528,
+  11901,
+  18177,
+  22960,
+  37672,
+  44053,
+  50272,
+  62574,
+  63434,
+  64094,
+  69788,
+  70750,
+  70826,
+  78503,
+  83851,
+  93911,
+  99894,
+  106484,
+  109080,
+  113890,
+  120244,
+  121398,
+  121426,
+  121950,
+  132093,
+  135161,
+  138308,
+  143496,
+  149355,
+  160045
+ ],
+ "fp16_vs_stored_good_cos_min": 0.9999998211860657,
+ "fp16_bad_rows_finite": 0,
+ "fp16_info": [
+  {
+   "idx": 881,
+   "n_tokens": 79,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 40.59375
+  },
+  {
+   "idx": 2291,
+   "n_tokens": 109,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 47.09375
+  },
+  {
+   "idx": 4664,
+   "n_tokens": 171,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 49.3125
+  },
+  {
+   "idx": 5291,
+   "n_tokens": 218,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 43.125
+  },
+  {
+   "idx": 11528,
+   "n_tokens": 135,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 51.8125
+  },
+  {
+   "idx": 11901,
+   "n_tokens": 158,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 43.78125
+  },
+  {
+   "idx": 18177,
+   "n_tokens": 105,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 40.375
+  },
+  {
+   "idx": 22960,
+   "n_tokens": 265,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 44.0625
+  },
+  {
+   "idx": 37672,
+   "n_tokens": 216,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 48.1875
+  },
+  {
+   "idx": 44053,
+   "n_tokens": 187,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 35.40625
+  },
+  {
+   "idx": 50272,
+   "n_tokens": 133,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 39.5625
+  },
+  {
+   "idx": 62574,
+   "n_tokens": 190,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 48.8125
+  },
+  {
+   "idx": 63434,
+   "n_tokens": 203,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 40.0625
+  },
+  {
+   "idx": 64094,
+   "n_tokens": 185,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 50.71875
+  },
+  {
+   "idx": 69788,
+   "n_tokens": 186,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 48.375
+  },
+  {
+   "idx": 70750,
+   "n_tokens": 103,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 36.625
+  },
+  {
+   "idx": 70826,
+   "n_tokens": 165,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 51.09375
+  },
+  {
+   "idx": 78503,
+   "n_tokens": 215,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 42.90625
+  },
+  {
+   "idx": 83851,
+   "n_tokens": 157,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 35.15625
+  },
+  {
+   "idx": 93911,
+   "n_tokens": 208,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 38.75
+  },
+  {
+   "idx": 99894,
+   "n_tokens": 200,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 41.875
+  },
+  {
+   "idx": 106484,
+   "n_tokens": 151,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 40.9375
+  },
+  {
+   "idx": 109080,
+   "n_tokens": 147,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 43.4375
+  },
+  {
+   "idx": 113890,
+   "n_tokens": 190,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 47.28125
+  },
+  {
+   "idx": 120244,
+   "n_tokens": 126,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 46.75
+  },
+  {
+   "idx": 121398,
+   "n_tokens": 143,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 36.375
+  },
+  {
+   "idx": 121426,
+   "n_tokens": 222,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 42.84375
+  },
+  {
+   "idx": 121950,
+   "n_tokens": 163,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 45.625
+  },
+  {
+   "idx": 132093,
+   "n_tokens": 223,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 39.0625
+  },
+  {
+   "idx": 135161,
+   "n_tokens": 235,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 44.0625
+  },
+  {
+   "idx": 138308,
+   "n_tokens": 183,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 50.46875
+  },
+  {
+   "idx": 143496,
+   "n_tokens": 221,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 50.625
+  },
+  {
+   "idx": 149355,
+   "n_tokens": 202,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 42.09375
+  },
+  {
+   "idx": 160045,
+   "n_tokens": 231,
+   "first_tok": "import",
+   "finite": false,
+   "layer": 2,
+   "max_abs_prev": 43.5
+  }
+ ],
+ "bf16_bad_rows_finite": 34,
+ "bf16_vs_stored_good_cos_min": 0.9999956488609314,
+ "fp32cpu_vs_bf16_cos": [
+  0.9999968409538269,
+  0.9999986290931702,
+  0.9999988079071045,
+  0.999997615814209,
+  0.9999977946281433,
+  0.9999984502792358,
+  0.9999988079071045,
+  0.9999987483024597,
+  0.9999987483024597,
+  0.9999988675117493,
+  0.9999979734420776,
+  0.9999985694885254,
+  0.9999991655349731,
+  0.9999992847442627,
+  0.9999986290931702,
+  0.9999992847442627,
+  0.9999991059303284,
+  0.9999990463256836,
+  0.9999973773956299,
+  0.9999992251396179,
+  0.9999980926513672,
+  0.9999991059303284,
+  0.9999985694885254,
+  0.9999990463256836,
+  0.9999980330467224,
+  0.9999985694885254,
+  0.9999986886978149,
+  0.9999986886978149,
+  0.9999989867210388,
+  0.9999985694885254,
+  0.999998927116394,
+  0.9999988675117493,
+  0.999998152256012,
+  0.9999985098838806
+ ],
+ "fp32cpu_finite": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ]
+}
