@@ -4,7 +4,7 @@ Code, analysis and manuscript for **"Why fused graphs cluster better: homophily,
 
 We cluster all 169,343 papers of ogbn-arxiv into their 40 subject areas with the embeddings of 15 open-weight models (8 generic decoder LLMs, 7 dedicated embedding models, plus SPECTER2 and TF-IDF/SVD references) and compare three methods: K-Means, spectral clustering on a cosine kNN graph, and spectral clustering on a fused graph (kNN graph + citation graph). Further analyses: homophily, edge overlap, connectivity, ablation (citation weight, number of neighbors, randomized citations), and cluster shape.
 
-> **Status:** work in progress. The manuscript text is complete, but the final result tables are being regenerated with the fixed eigensolver start vector and the repaired embeddings; `results/study/` is filled in as they finish.
+> **Results:** `results/study/benchmark/` (one JSON per model, plus `citation.json`) and `results/study/structure/` hold the final results of the study (fixed eigensolver start vector, repaired embeddings, Qwen3-32B-AWQ with the repaired paper). `results/figures/` holds the vector figures of the manuscript.
 
 ## Contents
 
